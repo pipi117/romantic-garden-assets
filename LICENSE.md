@@ -6,9 +6,9 @@
 
 **范围**　本许可适用于提供者有权授权的模型、内嵌材质和贴图、预览图、文档与提示词。第三方内容适用其各自的许可条款。
 
-**允许**　个人可免费下载、学习、研究、修改、组合这些资产，制作私人礼物及其他非商业作品。可免费展示或发布自己制作的非商业成品，包括渲染图、视频及可交互的网页。允许为成品正常显示和运行而加载所需模型。可以使用 AI 工具辅助搭建和修改场景，但须遵守下述限制。
+**允许**　个人可免费下载、学习、研究、修改、组合这些资产，制作私人礼物及其他非商业作品。可以使用 AI 工具辅助搭建和修改场景，但须遵守下述限制。
 
-**署名**　公开展示或发布时，请在作品说明、片尾或网页署名区写明 **Romantic Garden Assets** 并附上原 GitHub 仓库链接。修改过的资产请注明已修改。纯私人使用无需公开署名。不得移除已有的归属或许可信息，也不得将他人的资产声称为自己的原创。
+**署名**　公开展示或发布使用本项目素材或程序的作品（包括二创作品）时，即使只使用了一部分，也须在作品说明、片尾或网页署名区注明项目名 **Romantic Garden Assets**，并附上[原仓库链接](https://github.com/pipi117/romantic-garden-assets)。如有修改，请简要说明改动。纯私人使用无需公开署名。不得移除已有的署名或许可信息，也不得将他人的作品声称为自己的原创。
 
 **禁止**　未经权利人事先书面许可，不得进行以下行为。
 
@@ -24,7 +24,7 @@
 
 **Permitted uses** — Individuals may download, study, research, modify and combine the assets at no charge for personal gifts and other non-commercial projects. You may publicly display or publish your own finished non-commercial works for free, including renders, videos and interactive websites. You may load models as needed to display and run a finished work. AI-assisted scene creation and editing are allowed subject to the restrictions below.
 
-**Credit** — When publicly displaying or publishing a work, credit **Romantic Garden Assets** and link to the original GitHub repository in the description, end credits or website credits. Identify any modifications. Private use requires no public credit. Do not remove existing attribution or license notices or claim someone else's assets as your own original work.
+**Credit** — When publicly displaying or publishing a work that uses any part of this project's assets or code, including adaptations, credit  **Romantic Garden Assets** in the description, end credits or website credits. Include a [link to the original repository](https://github.com/pipi117/romantic-garden-assets) and briefly describe any changes. Private use requires no public credit. Do not remove existing attribution or license notices or claim someone else's work as your own.
 
 **Restrictions** — Unless you have prior written permission from the rights holder, you may not do any of the following.
 
